@@ -1,0 +1,29 @@
+appId: com.personal-finance-os
+productName: Personal Finance OS
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+mac:
+  target:
+    - dmg
+  icon: build/icon.icns
+  category: public.app-category.finance
+linux:
+  target:
+    - AppImage
+  icon: build/icon.png
+  category: Finance
